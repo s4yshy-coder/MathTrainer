@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066079313299",
+    "project_id": "mathtrainer-3069d",
+    "storage_bucket": "mathtrainer-3069d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066079313299:android:1de8e80fdc2bb01a091c66",
+        "android_client_info": {
+          "package_name": "com.example.mathtrainer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPAJ4z4Tm4ZhAYxQusYARLexp3MKw2W9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

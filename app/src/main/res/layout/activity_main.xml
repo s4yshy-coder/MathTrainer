@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6FC">
+
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MathTrainer"
+        android:textColor="#263A70"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="45dp"/>
+
+
+    <!-- Кнопка в провам верхнем углу -->
+    <ImageButton
+        android:id="@+id/btnProfile"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ic_profile"
+        android:background="@drawable/profile_button_bg"
+        android:scaleType="centerInside"
+        android:padding="12dp"
+        android:contentDescription="Профиль"
+        app:layout_constraintTop_toTopOf="@id/tvAppTitle"
+        app:layout_constraintBottom_toBottomOf="@id/tvAppTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginEnd="25dp"/>
+
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Добро пожаловать!"
+        android:textColor="#263A70"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvAppTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="55dp"/>
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Выбери режим и проверь свои знания"
+        android:textColor="#777777"
+        android:textSize="14sp"
+        app:layout_constraintTop_toBottomOf="@id/tvWelcome"
+        app:layout_constraintStart_toStartOf="@id/tvWelcome"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvModes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ИГРОВЫЕ РЕЖИМЫ"
+        android:textColor="#5269A8"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvDescription"
+        app:layout_constraintStart_toStartOf="@id/tvWelcome"
+        android:layout_marginTop="45dp"/>
+
+    <Button
+        android:id="@+id/btnPractice"
+        android:layout_width="0dp"
+        android:layout_height="75dp"
+        android:text="✏️  Тренировка"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#5269A8"
+        app:layout_constraintTop_toBottomOf="@id/tvModes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="50dp"/>
+
+    <Button
+        android:id="@+id/btnEndless"
+        android:layout_width="0dp"
+        android:layout_height="75dp"
+        android:text="⚡  Бесконечный режим"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:backgroundTint="#5269A8"
+        app:layout_constraintTop_toBottomOf="@id/btnPractice"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginTop="18dp"/>
+
+    <TextView
+        android:id="@+id/tvFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Развивайся каждый день!"
+        android:textColor="#999999"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="30dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

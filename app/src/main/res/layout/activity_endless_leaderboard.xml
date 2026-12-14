@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F4FA"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Бесконечный режим"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#263A70"
+        android:gravity="center"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Таблица лидеров"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#263A70"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <LinearLayout
+        android:background="@drawable/leaderboard_header_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Место / Email"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Лучший результат"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:background="@drawable/leaderboard_table_bg"
+        android:clipToOutline="true"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:id="@+id/llLeaderboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvEmptyLeaderboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Пока нет участников. Стань первым!"
+                android:textSize="16sp"
+                android:textColor="#777777"
+                android:gravity="center"
+                android:padding="30dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/tvLastResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Твой последний результат: 0 очков"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#263A70"
+        android:gravity="center"
+        android:padding="15dp" />
+
+    <Button
+        android:id="@+id/btnStartEndless"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Начать игру"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#263A70"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnBackToModes"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Вернуться назад к режимам"
+        android:textSize="16sp"
+        android:textColor="#263A70"
+        android:backgroundTint="#DDE2F0" />
+
+</LinearLayout>

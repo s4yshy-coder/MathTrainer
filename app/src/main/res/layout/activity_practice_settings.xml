@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F6FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="5dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Настройка тренировки"
+            android:textColor="#263A70"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Сложность -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Выбери сложность"
+            android:textColor="#263A70"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbEasy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Лёгкая"
+                android:textSize="17sp"
+                android:checked="true"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Средняя"
+                android:textSize="17sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbHard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сложная"
+                android:textSize="17sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+        </RadioGroup>
+
+        <!-- Операции -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Выбери операции"
+            android:textColor="#263A70"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgOperations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbAdditionSubtraction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Сложение и вычитание (+, −)"
+                android:textSize="17sp"
+                android:checked="true"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbMultiplicationDivision"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Умножение и деление (×, ÷)"
+                android:textSize="17sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbAllOperations"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Все четыре операции"
+                android:textSize="17sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+        </RadioGroup>
+
+        <!-- Количество примеров -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Количество примеров"
+            android:textColor="#263A70"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgQuestionCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbCount5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5"
+                android:textSize="18sp"
+                android:checked="true"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbCount10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10"
+                android:textSize="18sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+            <RadioButton
+                android:id="@+id/rbCount15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15"
+                android:textSize="18sp"
+                android:textColor="#263A70"
+                android:textColorHint="#777777"/>
+
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnStartPractice"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Начать тренировку"
+            android:textSize="18sp"
+            android:textAllCaps="false"
+            android:backgroundTint="#263A70"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Назад"
+            android:textSize="17sp"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
